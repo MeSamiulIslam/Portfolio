@@ -1,0 +1,89 @@
+Create a modern, responsive personal portfolio website for a software developer using clean UI and good typography.
+
+Person details (use exactly):
+- Name: Md. Samiul Islam
+- Location: Dhaka, Bangladesh
+- Email: mdsamiulislam28@gmail.com
+- Phone: +8801851-570827 (display optional; if shown, place in Contact only)
+- Social usernames/links: imdsamiulislam, MeSamiulIslam (create placeholders if direct URLs are unknown)
+
+Career headline:
+“Junior Software Developer (Laravel/PHP) | Manual Testing (SQA) | Data Science (MSc)”
+
+Primary CTA buttons in hero:
+- “Download Resume” (link to /assets/Md_Samiul_Islam_CV.pdf)
+- “Contact Me” (scroll to contact)
+- “View Projects” (scroll to projects)
+
+Website sections and menu (single-page with smooth scrolling):
+Home, About, Skills, Experience, Projects, Publications, Certifications, Education, Contact
+
+Content to include:
+
+ABOUT
+- Junior Software Developer at Business Automation Ltd. (June 2024 – Present)
+  - Laravel/PHP/JavaScript/MySQL web apps
+  - UI/UX improvements using Bootstrap, jQuery, AJAX, Select2
+  - API integration, Git/GitHub/Codelab, CI/CD basics
+  - Manual testing to ensure quality (functional/UI/regression)
+- Young Professional (Software Development) Intern at Business Automation Ltd. (Feb 2024 – May 2024)
+  - Responsive UI with Bootstrap/jQuery/Select2/AJAX, image upload
+  - Laravel modules (MVC, OOP), auth, CRUD, PDF generation
+  - APIs (Postman), Git, LAMP, SDLC, secure coding practices
+
+SKILLS (show as category cards + progress/labels):
+- Programming: PHP, Python, C/C++, JavaScript, SQL (MySQL)
+- Frameworks: Laravel, Django
+- Frontend/UI: Bootstrap, jQuery, AJAX, Select2
+- Data Science: Pandas, NumPy, Matplotlib, Seaborn, spaCy, Scikit-learn, Plotly
+- Visualization: Power BI, Tableau
+- GUI: Tkinter, Streamlit
+- Tools: Git, GitHub, Codelab, Postman, CI/CD basics
+- QA/SQA tools (from training): Jira, Selenium, TestNG, OWASP ZAP, JMeter, Locust, TestLink
+
+EXPERIENCE section:
+Create timeline cards for the two roles above with bullet points and tech tags.
+
+PROJECTS section (use filter tabs: Development / Testing / Academic):
+Development:
+- A2i Dashboard — role: developer — dynamic modules, secure backend logic, improved frontend usability
+- Bangladesh Hi-Tech Park Authority (BHTPA) — role: developer — feature/module development, backend + UI improvements
+
+Testing (Manual Tester engagements):
+- Bangladesh Tourism Board (BTB)
+- National Productivity Organization (NPO)
+- Smart Land Service Delivery System (SLSD)
+- Bangladesh Standards & Testing Institution (BSTI)
+- Bangladesh Investment Development Authority (BIDA)
+- Bangladesh Small and Cottage Industries Corporation (BSCIC)
+For each, write: performed functional/UI/regression testing, reported bugs, ensured quality.
+
+Academic:
+- Smart Irrigation System using IoT (Arduino Uno, soil moisture sensor, humidity sensor, pump, ESP8266)
+- MSc Thesis: “Exploring the Relationship Between Air Quality Index and Lung Cancer Mortality in Dhaka: Predictive Modeling and Impact Assessment.”
+
+PUBLICATIONS
+- “Metaverse on Education: Reviewing Opportunities and Challenges,” IEEE Open Journal on Immersive Displays, Early Access, July 2025 (add DOI text).
+
+CERTIFICATIONS
+- Data Science and Machine Learning — AiQuest (supervised/unsupervised/recommender/reinforcement learning)
+- Software Quality Assurance — SQA Academy (STLC, test plan/cases, Selenium, Postman, Jira, OWASP ZAP, JMeter, Locust)
+- PHP Laravel & Vue — Ostad (Laravel fundamentals + REST API + Vue integration + deployment)
+
+EDUCATION
+- MSc (Engg.) CSE (Data Science), Daffodil International University, 2024, CGPA 3.79/4.00
+- BSc (Engg.) CSE, Daffodil International University, 2021, CGPA 2.84/4.00
+
+CONTACT
+- Contact form (name/email/message)
+- Email and location
+- Social icons
+
+Design + technical requirements:
+- Build with React + Next.js (preferred) OR plain HTML/CSS/JS if simpler, but must be responsive.
+- Add dark/light mode toggle.
+- Add smooth scrolling and active menu highlight.
+- Use reusable components for section layout and project cards.
+- Include basic SEO: title, meta description, Open Graph placeholders.
+- Accessibility: semantic headings, keyboard-friendly nav, proper contrast.
+- Provide clear instructions at the top of the code: where to edit content and how to add project items.
